@@ -1,5 +1,5 @@
 [package]
-authors = ["Sebastian Rousseau <sebastian.rousseau@gmail.com"]
+authors = ["Sebastian Rousseau <sebastienrousseau@users.noreply.github.com"]
 categories = ["finance", "parsing", "command-line-utilities", "config"]
 description = "A Rust library to manage ISO 20022 pain.001 payment initiation messages widely used for corporate to bank payments."
 edition = "2021"
